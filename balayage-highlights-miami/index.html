@@ -28,8 +28,9 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="YSV Hair Salon & Spa home"><img width="558" height="994" src="/assets/images/ysv-logo.png" alt=""><span>YSV<small>HAIR SALON &amp; SPA · MIAMI</small></span></a>
-    <nav class="main" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <a class="logo" href="/" aria-label="YSV Hair Salon & Spa home"><img width="558" height="994" src="/assets/images/ysv-logo.png" alt=""><span class="logo-text"><span class="logo-word"><span>Y</span><span>S</span><span>V</span></span><small><span>HAIR SALON</span> <span>&amp; SPA · MIAMI</span></small></span></a>
+    <nav class="main" id="site-nav" aria-label="Main">
       <a href="/services/">Services</a>
       <a href="/hair-extensions-miami/">Extensions</a>
       <a href="/balayage-highlights-miami/" aria-current="page">Color</a>
@@ -59,13 +60,13 @@
             <a class="btn ghost" href="/services/">Full price list</a>
           </div>
         </div>
-        <div class="photo"><img width="1280" height="1280" src="/assets/images/caramel-balayage-miami.webp" alt="Caramel balayage with long layers at YSV" fetchpriority="high" style="object-position:50% 40%"></div>
+        <div class="photo"><img width="1536" height="1024" src="/assets/images/caramel-balayage-miami-bay.webp" alt="Caramel balayage framing a layered brunette blowout" fetchpriority="high" style="object-position:65% 35%"></div>
       </div>
     </div>
   </section>
 
 <section class="" aria-label="About our color"><div class="wrap"><div class="split">
-      <figure><img width="576" height="432" src="/assets/images/copper-balayage-miami.webp" alt="Style example: copper balayage on long straight hair" loading="lazy"><figcaption class="img-label">Style example</figcaption></figure>
+      <figure><img width="1200" height="1200" src="/assets/images/copper-balayage-bay.webp" alt="Style example: copper balayage on long chestnut waves" loading="lazy"><figcaption class="img-label">Style example</figcaption></figure>
       <div class="prose"><p class="eyebrow">Professional hair coloring</p><h2>A custom formula, every time</h2><p>When it comes to color, our team never works from a stock shade. Your colorist looks at your natural base, your skin tone and how often you want to come back, then mixes a formula for you.</p><p>We offer highlights, ombré, balayage, color correction and repair treatments for retouched or damaged hair.</p></div>
     </div><div class="split flip">
       <figure><img width="640" height="960" src="/assets/images/yair-vaknin-hair-stylist-miami.webp" alt="Yair Vaknin styling a client&#x27;s color" loading="lazy"></figure>
@@ -159,5 +160,6 @@
 {"@context": "https://schema.org", "@graph": [{"@type": "HairSalon", "@id": "https://ysvhairsalon.com/#salon", "name": "YSV Hair Salon & Spa", "description": "Boutique full-service hair salon and spa in Edgewater, Miami: balayage, highlights, hair extensions, keratin, men's grooming, facials and nails.", "url": "https://ysvhairsalon.com/", "logo": "https://ysvhairsalon.com/assets/images/ysv-logo.png", "image": ["https://ysvhairsalon.com/assets/images/ysv-hair-salon-team-miami.webp", "https://ysvhairsalon.com/assets/images/caramel-balayage-miami.webp", "https://ysvhairsalon.com/assets/images/yair-vaknin-hair-stylist-miami.webp"], "telephone": "+1-786-574-9850", "email": "yvhairsalon@gmail.com", "priceRange": "$$$", "founder": {"@type": "Person", "name": "Yair Vaknin"}, "foundingDate": "2011", "address": {"@type": "PostalAddress", "streetAddress": "1900 N Bayshore Dr, Suite 206", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33132", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 25.7949176, "longitude": -80.1871107}, "hasMap": "https://www.google.com/maps?cid=10579443962337420488", "sameAs": ["https://www.instagram.com/ysv_salon_spa/", "https://www.google.com/search?kgmid=/g/11b7k0fgcy", "https://share.google/eKOMB9QD16n1FtKdh"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"}], "areaServed": ["Edgewater", "Wynwood", "Midtown Miami", "Design District", "Downtown Miami", "Brickell", "Miami Beach"], "knowsLanguage": ["en", "es"], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Free valet parking", "value": true}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ysvhairsalon.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://ysvhairsalon.com/services/"}, {"@type": "ListItem", "position": 3, "name": "Balayage & highlights", "item": "https://ysvhairsalon.com/balayage-highlights-miami/"}]}, {"@type": "Service", "name": "Balayage & highlights", "url": "https://ysvhairsalon.com/balayage-highlights-miami/", "areaServed": "Miami, FL", "provider": {"@id": "https://ysvhairsalon.com/#salon"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is balayage at YSV?", "acceptedAnswer": {"@type": "Answer", "text": "Balayage starts at $249. Length, thickness and how much lightening you need set the final price, which your colorist confirms at the consultation."}}, {"@type": "Question", "name": "Can you fix color done somewhere else?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer color correction and repair treatments for retouched or damaged hair. Book a consultation so we can see your hair first."}}, {"@type": "Question", "name": "Do you add a bond treatment?", "acceptedAnswer": {"@type": "Answer", "text": "Olaplex is available from $50 to protect the hair during lightening."}}]}]}
 </script>
 <script src="/assets/js/reels.js" defer></script>
+<script src="/assets/js/nav.js" defer></script>
 </body>
 </html>

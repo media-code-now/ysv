@@ -30,8 +30,9 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="YSV Hair Salon & Spa home"><img width="558" height="994" src="/assets/images/ysv-logo.png" alt=""><span>YSV<small>HAIR SALON &amp; SPA · MIAMI</small></span></a>
-    <nav class="main" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <a class="logo" href="/" aria-label="YSV Hair Salon & Spa home"><img width="558" height="994" src="/assets/images/ysv-logo.png" alt=""><span class="logo-text"><span class="logo-word"><span>Y</span><span>S</span><span>V</span></span><small><span>HAIR SALON</span> <span>&amp; SPA · MIAMI</span></small></span></a>
+    <nav class="main" id="site-nav" aria-label="Main">
       <a href="/services/">Services</a>
       <a href="/hair-extensions-miami/">Extensions</a>
       <a href="/balayage-highlights-miami/">Color</a>
@@ -50,9 +51,9 @@
 <main>
   <section class="hero full" aria-labelledby="h1">
     <div class="hero-slides slides">
-      <img width="1280" height="1280" class="on" src="/assets/images/caramel-balayage-miami.webp" alt="Layered caramel balayage on long hair at YSV Hair Salon &amp; Spa" fetchpriority="high" style="object-position:50% 35%">
-      <img width="1600" height="900" src="/assets/images/auburn-curls-hair-salon.webp" alt="Long copper-brown hair with soft natural waves" loading="lazy" style="object-position:50% 50%">
-      <img width="1600" height="900" src="/assets/images/glossy-long-hair-treatment.webp" alt="Glossy long brunette hair" loading="lazy" style="object-position:50% 50%">
+      <img width="1536" height="1024" class="on" src="/assets/images/caramel-balayage-miami-bay.webp" alt="Caramel balayage framing a layered brunette blowout" fetchpriority="high" style="object-position:65% 35%">
+      <img width="1536" height="1024" src="/assets/images/auburn-curls-hair-salon-bay.webp" alt="Sunlit auburn curls" loading="lazy" style="object-position:60% 35%">
+      <img width="1536" height="1024" src="/assets/images/glossy-long-hair-treatment-bay.webp" alt="Long, glossy dark brunette hair" loading="lazy" style="object-position:55% 35%">
     </div>
     <div class="hero-overlay"></div>
     <div class="wrap hero-content">
@@ -85,7 +86,7 @@
       </div>
       <div class="menu">
         <div class="menu-col">
-          <figure class="svc-fig"><img width="576" height="324" class="svc-img" src="/assets/images/blonde-ombre-style-miami.webp" alt="Style example: blonde ombré on long straight hair" loading="lazy"><figcaption class="img-label">Style example</figcaption></figure>
+          <figure class="svc-fig"><img width="1536" height="1024" class="svc-img" src="/assets/images/blonde-ombre-style-miami-bay.webp" alt="Champagne blonde ombré waves" loading="lazy"><figcaption class="img-label">Style example</figcaption></figure>
           <h3>Hair</h3>
           <a class="item" href="/balayage-highlights-miami/"><strong>Balayage &amp; highlights</strong><em>Color</em><p>Hand-painted balayage, foil highlights, blonding and color correction.</p></a>
           <a class="item" href="/hair-extensions-miami/"><strong>Hair extensions</strong><em>Length · volume</em><p>Tape-in and keratin extensions matched and blended to your natural hair.</p></a>
@@ -94,7 +95,7 @@
           <a class="item" href="/haircuts-blowouts-miami/"><strong>Cuts &amp; blowouts</strong><em>Women · men</em><p>Precision cuts, styling and blowouts for everyday and events.</p></a>
         </div>
         <div class="menu-col">
-          <img width="1024" height="597" class="svc-img" src="/assets/images/massage-spa-miami.webp" alt="Relaxing massage treatment in the spa" loading="lazy">
+          <img width="1536" height="1024" class="svc-img" src="/assets/images/massage-spa-miami-bay.webp" alt="Shoulder massage in soft window light" loading="lazy">
           <h3>Spa</h3>
           <a class="item" href="/hydrafacial-miami/"><strong>HydraGlow &amp; facials</strong><em>Skin</em><p>Exfoliate, extract and hydrate in one treatment with no downtime.</p></a>
           <a class="item" href="/scalp-micropigmentation/"><strong>Scalp micropigmentation</strong><em>Density</em><p>Pigment that recreates the look of fuller hair or a close-shaved hairline.</p></a>
@@ -554,5 +555,6 @@ let i=0;setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].class
 </script>
 <script src="/assets/js/google-reviews.js" defer></script>
 <script src="/assets/js/reels.js" defer></script>
+<script src="/assets/js/nav.js" defer></script>
 </body>
 </html>

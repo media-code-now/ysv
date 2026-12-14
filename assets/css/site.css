@@ -43,6 +43,23 @@ nav.main a{text-decoration:none;color:var(--muted)}
 nav.main a:hover{color:var(--ink)}
 @media (max-width:860px){nav.main{display:none}}
 
+/* mobile header: hamburger | logo | phone */
+.menu-toggle{display:none}
+@media (max-width:860px){
+  .top .wrap{display:grid;grid-template-columns:2.75rem 1fr 2.75rem;gap:.75rem}
+  .top .logo{justify-self:center}
+  .top-actions .btn{display:none}
+  .menu-toggle{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:2.75rem;height:2.75rem;padding:0;background:none;border:1px solid var(--brass);border-radius:50%;color:var(--glass);cursor:pointer}
+  .menu-toggle span{display:block;width:18px;height:1.5px;background:currentColor;border-radius:1px;transition:transform .25s,opacity .25s}
+  .nav-open .menu-toggle span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .nav-open .menu-toggle span:nth-child(2){opacity:0}
+  .nav-open .menu-toggle span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  .menu-toggle:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+  .nav-open nav.main{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;padding:.5rem clamp(16px,4vw,40px) 1rem;background:var(--bg);border-bottom:1px solid var(--line);font-size:1.05rem}
+  .nav-open nav.main a{padding:.85rem 0;border-bottom:1px solid var(--line);color:var(--ink)}
+  .nav-open nav.main a:last-child{border-bottom:0}
+}
+
 /* logo mark */
 .logo{display:inline-flex;align-items:center;gap:.7rem}
 .logo img{height:2.6rem;width:auto;display:block}
@@ -290,3 +307,13 @@ summary{font-weight:500;font-size:1.1rem}
 .course-price{font-size:2rem;font-weight:500;margin-top:1rem}
 @media (max-width:860px){.courses{grid-template-columns:1fr}}
 .course-fig{margin-bottom:2.5rem}.course-fig .svc-img{aspect-ratio:21/9;object-position:50% 40%}
+
+/* mobile header logo: text stacked into one even-width block */
+@media (max-width:860px){
+  .top .logo{gap:.55rem}
+  .top .logo img{height:2.9rem}
+  .top .logo-text{display:flex;flex-direction:column;width:max-content;line-height:1}
+  .top .logo-word{display:flex;justify-content:space-between;font-size:1.45rem;letter-spacing:0;line-height:1}
+  .top .logo small{display:flex;flex-direction:column;gap:.12rem;margin-top:.3rem;font-size:.5rem;letter-spacing:.14em}
+  .top .logo small span{display:block;text-align:justify;text-align-last:justify;margin-right:-.14em}
+}
