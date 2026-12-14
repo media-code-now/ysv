@@ -306,7 +306,6 @@ summary{font-weight:500;font-size:1.1rem}
 .course li:last-child{border-bottom:0}
 .course-price{font-size:2rem;font-weight:500;margin-top:1rem}
 @media (max-width:860px){.courses{grid-template-columns:1fr}}
-.course-fig{margin-bottom:2.5rem}.course-fig .svc-img{aspect-ratio:21/9;object-position:50% 40%}
 
 /* mobile header logo: text stacked into one even-width block */
 @media (max-width:860px){
