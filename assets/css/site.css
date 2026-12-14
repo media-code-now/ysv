@@ -265,3 +265,28 @@ summary{font-weight:500;font-size:1.1rem}
 .img-label{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:.5rem}
 .svc-fig{margin:0 0 1.5rem}
 .svc-fig .svc-img{margin-bottom:0}
+
+/* Recent work: short muted reels */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin:0;padding:0;list-style:none}
+.reels li{margin:0}
+.reel{margin:0;position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:6px;border:1px solid var(--line);background:var(--surface)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem .8rem .7rem;font-size:.78rem;letter-spacing:.04em;color:#F2ECE0;background:linear-gradient(transparent,rgba(11,10,8,.85))}
+.reel-toggle{position:absolute;top:.5rem;right:.5rem;width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid rgba(242,236,224,.5);background:rgba(11,10,8,.55);color:#F2ECE0;font-size:.8rem;cursor:pointer;display:grid;place-items:center}
+.reel-toggle:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+@media (max-width:860px){.reels{grid-template-columns:repeat(2,1fr)}}
+
+/* private courses: three tiers, metal accent on the top edge */
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;align-items:start}
+.course{--metal:linear-gradient(90deg,#9A9A9A,#E4E4E4,#9A9A9A);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2rem 1.75rem;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.5rem}
+.course::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--metal)}
+.course.gold{--metal:linear-gradient(90deg,#B08A2E,#E6C878,#B08A2E);border-color:var(--brass)}
+.course.platinum{--metal:linear-gradient(90deg,#CFC6B2,#F4EFE3,#CFC6B2)}
+.course h3{font-size:1.8rem;font-style:italic}
+.course-meta{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+.course ul{list-style:none;margin:.75rem 0 0;padding:0}
+.course li{padding:.55rem 0;border-bottom:1px dotted var(--line);color:var(--muted)}
+.course li:last-child{border-bottom:0}
+.course-price{font-size:2rem;font-weight:500;margin-top:1rem}
+@media (max-width:860px){.courses{grid-template-columns:1fr}}
+.course-fig{margin-bottom:2.5rem}.course-fig .svc-img{aspect-ratio:21/9;object-position:50% 40%}
